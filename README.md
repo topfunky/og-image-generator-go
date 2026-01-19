@@ -18,6 +18,8 @@ Based on the approach from [Mat Ryer's blog post](https://pace.dev/blog/2020/03/
 - **System Font Fallback**: Automatically uses available system fonts if custom fonts aren't provided
 - **PNG Output**: Generates high-quality PNG files ready for web use
 
+<img width="1200" height="628" alt="debug-og-image" src="https://github.com/user-attachments/assets/5e92e1f4-91d6-4b8e-a59f-aa0cf4e51818" />
+
 ## Installation
 
 ### Homebrew (macOS and Linux)
