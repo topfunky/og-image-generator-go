@@ -4,8 +4,6 @@ A Go application for generating dynamic social share images (Open Graph images) 
 
 Based on the approach from [Mat Ryer's blog post](https://pace.dev/blog/2020/03/02/dynamically-generate-social-images-in-golang-by-mat-ryer.html) on programmatically generating beautiful social media images in Go.
 
-![OpenGraph social image](https://topfunky.com/2026/easy-tools-you-should-use/og-image.out.png)
-
 ## Features
 
 - **Optimized Dimensions**: Generates 1200x628px images optimized for Twitter/Facebook (configurable)
